@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
 ])
 
 ```
+=======
+# hospital-flow
+Uma plataforma modular para automação de processos de negócios, inteligência documental (OCR) e interoperabilidade na área da saúde, utilizando os padrões HL7/FHIR.
+>>>>>>> 86f65c61e9a83af758ec9b9c2269e4ec2b7a3228
