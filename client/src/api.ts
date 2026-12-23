@@ -38,7 +38,7 @@ export async function api<T = unknown>(caminho: string, { metodo = 'GET', corpo,
 
 export interface Carregamento<T> {
   dados: T | null;
-  erro: string | null;
+  erro: string | null; 
   recarregar: () => Promise<void>;
 }
 
